@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(47, 88%, 63%);
+  padding: 20px;
+}
+
+.card {
+  padding: 20px;
+  width: 350px;
+  max-width: 100%;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 10px 10px rgb(15 11 11);
+  border: 1px solid hsl(240, 4%, 5%);
+}
+
+.card-image img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+.learning {
+  width: 55px;
+  height: 12px;
+  padding: 8px;
+  font-size: 0.8rem;
+  color: hsl(240, 4%, 5%);
+  font-weight: 600;
+  border-radius: 10%;
+  background-color: hsl(47, 88%, 63%);
+}
+.card-title {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: hsl(240, 4%, 5%);
+  line-height: 1.4;
+}
+
+.card-description {
+  font-size: 16px;
+  color: hsl(240, 3%, 7%);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* Yazar bilgileri */
+.card-author {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.author-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.author-name {
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: hsl(240, 4%, 5%);
+  font-weight: 600;
+}
+
+.publish-date {
+  font-size: 0.8rem;
+  color: hsl(0, 0%, 4%);
+}
+
+/* Mobil uyumluluk */
+@media (max-width: 400px) {
+  .card {
+    width: 100%;
+  }
+  .card-title {
+    font-size: 1.1rem;
+  }
+  .card-description {
+    font-size: 0.85rem;
+  }
+  .author-name {
+    font-size: 0.8rem;
+  }
+  .publish-date {
+    font-size: 0.7rem;
+  }
+}
